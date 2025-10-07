@@ -67,7 +67,7 @@
                 android:layout_gravity="end"
                 android:fontFamily="@font/poppins_bold"
                 android:textSize="15sp"
-                android:text="Satwa Selanjutnya"
+                android:text="Selesai"
                 app:cornerRadius="0dp" />
 
 
