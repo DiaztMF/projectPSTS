@@ -26,7 +26,7 @@ public class BurungCenderawasih extends AppCompatActivity {
         button = findViewById(R.id.button);
 
         button.setOnClickListener(v -> {
-            Intent intent = new Intent(BurungCenderawasih.this, Komodo.class);
+            Intent intent = new Intent(BurungCenderawasih.this, SecondActivity.class);
             startActivity(intent);
         });
     }
