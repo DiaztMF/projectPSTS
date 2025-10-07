@@ -175,8 +175,8 @@
                     <ImageView
                         android:id="@+id/imageViewP3"
                         android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        app:srcCompat="@drawable/komodosmt_3" />
+                        android:layout_height="210dp"
+                        app:srcCompat="@drawable/_7_naufal_azzam_hananta" />
 
                     <TextView
                         android:id="@+id/textViewP3"
