@@ -210,8 +210,8 @@
                     <ImageView
                         android:id="@+id/imageViewP4"
                         android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        app:srcCompat="@drawable/komodosmt_3" />
+                        android:layout_height="210dp"
+                        app:srcCompat="@drawable/_2_marcell_dimas_saputra" />
 
                     <TextView
                         android:id="@+id/textViewP4"
