@@ -140,8 +140,8 @@
                     <ImageView
                         android:id="@+id/imageViewP2"
                         android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        app:srcCompat="@drawable/komodosmt_3" />
+                        android:layout_height="210dp"
+                        app:srcCompat="@drawable/_5_fadlan_khoirul_annam" />
 
                     <TextView
                         android:id="@+id/textViewP2"
